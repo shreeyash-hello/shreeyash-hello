@@ -9,7 +9,7 @@
 ## 🛠️ Skills
 - **Languages:** Python, SQL, R  
 - **Libraries & Tools:** Pandas, NumPy, Scikit-learn, TensorFlow, NLTK, Matplotlib  
-- **Specialties:** Time Series Forecasting, NLP, Data Visualization, MCDM (TOPSIS)  
+- **Specialties:** Time Series Forecasting, NLP, Data Visualization, MCDM (TOPSIS), Business Analytics
 
 ---
 
@@ -21,6 +21,4 @@
 ---
 
 ## 📫 Connect with Me
-- LinkedIn: [linkedin.com/in/your-linkedin](https://linkedin.com/in/your-linkedin)  
-- GitHub: [github.com/your-username](https://github.com/your-username)  
-- Email: your.email@example.com  
+- LinkedIn: [linkedin.com/in/your-linkedin]([https://linkedin.com/in/your-linkedin](https://www.linkedin.com/in/shreeyash-borse-5733b91aa/))
