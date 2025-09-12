@@ -22,4 +22,4 @@
 ---
 
 ## 📫 Connect with Me
-- LinkedIn: [linkedin.com/in/your-linkedin]((https://www.linkedin.com/in/shreeyash-borse-5733b91aa/))
+- [LinkedIn](https://www.linkedin.com/in/shreeyash-borse-5733b91aa/)
