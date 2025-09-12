@@ -13,10 +13,8 @@
 
 ---
 
-## 📂 Featured Projects
-- [Hotel Reviews Topic Modeling](https://github.com/your-username/hotel-reviews-topic-modeling) – NLP to extract key customer insights  
-- [Time Series Forecasting](https://github.com/your-username/time-series-forecasting) – ARIMA & Exponential Smoothing  
-- [TOPSIS Decision-Making](https://github.com/your-username/topsis-project) – Multi-criteria decision-making  
+## 📂 Featured Projects 
+- [Decision Analytics](https://github.com/shreeyash-hello/Business-Analytics-and-Decision-Science) – Multi-criteria decision-making, predictive and prescriptive analytics.
 (PS: Profile under construction)
 
 ---
