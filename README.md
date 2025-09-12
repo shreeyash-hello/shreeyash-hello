@@ -15,6 +15,7 @@
 
 ## 📂 Featured Projects 
 - [Decision Analytics](https://github.com/shreeyash-hello/Business-Analytics-and-Decision-Science) – Multi-criteria decision-making, predictive and prescriptive analytics.
+- [Wavelet Application](https://github.com/shreeyash-hello/Wavelet-Application) - Mathematical and Statistical Analysis, Python Programming, Django web development.
 (PS: Profile under construction)
 
 ---
