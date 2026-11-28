@@ -2,7 +2,7 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:4169E1,100:00C9A7&height=200&section=header&text=Hey%20There!%20I'm%20Shreeyash%20👋&fontSize=35&fontColor=ffffff&font=Poppins&animation=fadeIn&fontAlignY=38&desc=Business%20Analytics%20%7C%20Data%20Science%20%7C%20Technology&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:4169E1,100:00C9A7&height=200&section=header&text=Hey%20There!%20I'm%20Shreeyash%20👋&fontSize=35&fontColor=ffffff&font=Righteous&animation=fadeIn&fontAlignY=38&desc=Business%20Analytics%20%7C%20Data%20Science%20%7C%20Technology&descAlignY=60&descSize=16" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Associate+Business+Analyst+%40+TIQS;Turning+Data+into+Insights+%F0%9F%93%8A;Exploring+Machine+Learning+%26+AI+%F0%9F%A4%96;Building+Data-Driven+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
 
