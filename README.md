@@ -55,6 +55,7 @@ me = Shreeyash()
 <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white"/>
 <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
+<img src="https://img.shields.io/badge/MoEngage-FF5A5F?style=for-the-badge&logo=moengage&logoColor=white"/>
 
 ### 🤖 Machine Learning & Libraries
 
