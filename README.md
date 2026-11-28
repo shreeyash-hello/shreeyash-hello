@@ -50,7 +50,7 @@ me = Shreeyash()
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,r" />
+<img src="https://skillicons.dev/icons?i=python,r,java,cpp" />
 
 ### 📊 Data Analytics & Visualization
 
